@@ -1,5 +1,7 @@
 # Project Name
 
+Created by [wildfirebill](https://github.com/wildfirebill)
+
 [![License](https://img.shields.io/github/license/wildfirebill/project-name)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/wildfirebill/project-name)](https://github.com/wildfirebill/project-name/stargazers)
 [![GitHub issues](https://img.shields.io/github/issues/wildfirebill/project-name)](https://github.com/wildfirebill/project-name/issues)
